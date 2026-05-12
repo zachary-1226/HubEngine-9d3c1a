@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section>
+    <article id="hero">
+      <h1 class="heading_shadow">SPECIAL OFFER</h1>
+      <p>
+        30% Off This Weekend 
+      </p>
+      <a href="{% url 'book' %}" class="cta"> Book now </a>
+    </article>
+  </section>
+  <section>
+    <article>
+      <h2>Core Services</h2>
+      <p>
+        Zachary Service provides a comprehensive suite of business logic engines designed for scalability and performance.
+      </p>
+      <p>
+        <a href="{% url 'menu' %}">View Services</a>
+      </p>
+    </article>
+    <article>
+      <h2>Consultation</h2>
+      <p>
+        Schedule a session to discuss how Hub Engine can streamline your workflow and data processing needs.
+      </p>
+      <p>
+        <a href="{% url 'book' %}">Schedule Now</a>
+      </p>
+    </article>
+    <article>
+      <h2>Support Hours</h2>
+      <p>
+        The Zachary Service platform is monitored 24/7, with active technical support during the following hours:
+      </p>
+      <ul>
+        <li>Mon - Fri: 9am - 6pm</li>
+        <li>Sat - Sun: 10am - 4pm</li>
+      </ul>
+    </article>
+  </section>
+{% endblock %}
